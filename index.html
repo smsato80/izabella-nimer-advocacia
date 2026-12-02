@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Izabella Maria Cassetari Nimer, advogada, OAB/SP nº 109.215, em São José do Rio Preto – SP. Atuação em Direito Cível, de Família, Criminal e Trabalhista, com destaque para homologação de divórcio estrangeiro junto ao STJ." />
+    <link rel="icon" href="data:," />
+    <title>Izabella Maria Cassetari Nimer — Advogada · OAB/SP 109.215 · São José do Rio Preto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #fbf9f5;
+        --ink: #23211c;
+        --ink-soft: #5b564c;
+        --line: #d9d2c3;
+        --line-strong: #23211c;
+        --gold: #8f6f27;
+        --button-bg: #23211c;
+        --button-ink: #fbf9f5;
+        --serif: "Cormorant Garamond", "Georgia", serif;
+        --sans: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #16140f;
+          --ink: #eae4d6;
+          --ink-soft: #aaa192;
+          --line: #3b372c;
+          --line-strong: #eae4d6;
+          --gold: #c2a356;
+          --button-bg: #eae4d6;
+          --button-ink: #16140f;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--sans);
+        font-size: 1.0625rem;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        max-width: 68rem;
+        margin: 0 auto;
+        padding: 0 2rem;
+      }
+
+      /* ---------- Timbrado ---------- */
+      .letterhead { padding-top: 2.25rem; }
+      .letterhead-row {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 2rem;
+        padding-bottom: 1.1rem;
+      }
+      .firm {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        min-width: 0;
+      }
+      .monogram {
+        flex: none;
+        width: 3rem;
+        height: 3rem;
+        border: 1px solid var(--line-strong);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--serif);
+        font-weight: 600;
+        font-size: 1.3rem;
+        letter-spacing: 0.04em;
+      }
+      .firm-name {
+        font-family: var(--serif);
+        font-weight: 600;
+        font-size: 1.45rem;
+        line-height: 1.15;
+      }
+      .firm-sub {
+        font-size: 0.85rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+        margin-top: 0.2rem;
+      }
+      .letterhead-meta {
+        text-align: right;
+        font-size: 0.95rem;
+        line-height: 1.5;
+        color: var(--ink-soft);
+        white-space: nowrap;
+      }
+      .letterhead-meta strong { color: var(--ink); font-weight: 600; }
+      .rule-double {
+        border-top: 2px solid var(--line-strong);
+        border-bottom: 1px solid var(--gold);
+        height: 4px;
+      }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 7fr) minmax(0, 3fr);
+        gap: 3rem;
+        padding: 4.5rem 0 4rem;
+      }
+      .hero h1 {
+        font-family: var(--serif);
+        font-weight: 600;
+        font-size: clamp(2.9rem, 6.5vw, 4.6rem);
+        line-height: 1.04;
+        margin: 0 0 1.6rem;
+        letter-spacing: 0.005em;
+      }
+      .hero .intro {
+        font-size: 1.15rem;
+        line-height: 1.7;
+        max-width: 34rem;
+        margin: 0 0 2.4rem;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+        min-height: 3rem;
+        padding: 0.8rem 1.7rem;
+        background: var(--button-bg);
+        color: var(--button-ink);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1rem;
+        border-radius: 1px;
+        transition: opacity 0.2s ease;
+      }
+      .btn:hover, .btn:focus-visible { opacity: 0.85; }
+      .btn svg { flex: none; }
+      .hero-aside {
+        border-left: 1px solid var(--line);
+        padding-left: 1.75rem;
+        align-self: start;
+        margin-top: 0.6rem;
+      }
+      .hero-aside dl { margin: 0; }
+      .hero-aside dt {
+        font-size: 0.78rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+        margin: 0 0 0.15rem;
+      }
+      .hero-aside dd {
+        margin: 0 0 1.3rem;
+        font-size: 1rem;
+        line-height: 1.45;
+      }
+      .hero-aside dd:last-child { margin-bottom: 0; }
+
+      /* ---------- Seções ---------- */
+      section { padding: 3.5rem 0; }
+      .section-head {
+        display: flex;
+        align-items: baseline;
+        gap: 1.5rem;
+        border-top: 1px solid var(--line-strong);
+        padding-top: 1.4rem;
+        margin-bottom: 2.6rem;
+      }
+      .section-head h2 {
+        font-family: var(--serif);
+        font-weight: 600;
+        font-size: 2rem;
+        line-height: 1.15;
+        margin: 0;
+      }
+      .section-head .sec-note {
+        margin-left: auto;
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: 1.05rem;
+        color: var(--ink-soft);
+        text-align: right;
+      }
+
+      /* ---------- Índice de áreas ---------- */
+      .index-list { list-style: none; margin: 0; padding: 0; }
+      .index-list > li {
+        display: grid;
+        grid-template-columns: 4.5rem minmax(0, 5fr) minmax(0, 7fr);
+        gap: 1.5rem;
+        padding: 1.9rem 0;
+        border-bottom: 1px solid var(--line);
+        align-items: start;
+      }
+      .index-list > li:first-child { padding-top: 0.5rem; }
+      .index-list > li:last-child { border-bottom: none; padding-bottom: 0; }
+      .idx-num {
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: 1.35rem;
+        line-height: 1.3;
+        color: var(--gold);
+      }
+      .idx-name {
+        font-family: var(--serif);
+        font-weight: 600;
+        font-size: 1.85rem;
+        line-height: 1.15;
+        margin: 0;
+      }
+      .idx-body p { margin: 0 0 1rem; max-width: 30rem; }
+      .idx-body p:last-child { margin-bottom: 0; }
+      .idx-body .narrow { max-width: 24rem; }
+      .destaque { margin-top: 1.4rem; max-width: 32rem; }
+      .destaque h3 {
+        font-family: var(--serif);
+        font-weight: 600;
+        font-size: 1.3rem;
+        line-height: 1.3;
+        margin: 0 0 0.4rem;
+      }
+      .destaque p { color: var(--ink-soft); }
+
+      /* ---------- Sobre ---------- */
+      .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+        gap: 3rem;
+      }
+      .about-text { max-width: 38rem; }
+      .about-text p { margin: 0 0 1.15rem; font-size: 1.1rem; }
+      .about-text p:last-child { margin-bottom: 0; }
+      .about-text p:first-child::first-letter {
+        font-family: var(--serif);
+        font-weight: 600;
+        font-size: 3.4em;
+        float: left;
+        line-height: 0.82;
+        padding-right: 0.12em;
+        padding-top: 0.05em;
+      }
+      .about-aside {
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: 1.3rem;
+        line-height: 1.5;
+        color: var(--ink-soft);
+        border-top: 1px solid var(--gold);
+        padding-top: 1.2rem;
+        align-self: start;
+        max-width: 16rem;
+      }
+
+      /* ---------- Contato ---------- */
+      .contact-lede { max-width: 36rem; margin: 0 0 2.2rem; font-size: 1.1rem; }
+      .contact-lines { max-width: 40rem; }
+      .contact-line {
+        display: grid;
+        grid-template-columns: 9rem 1fr;
+        gap: 1.5rem;
+        padding: 1.05rem 0;
+        border-bottom: 1px solid var(--line);
+        align-items: baseline;
+      }
+      .contact-line:first-child { border-top: 1px solid var(--line); }
+      .contact-line .k {
+        font-size: 0.8rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+      }
+      .contact-line .v { font-size: 1.12rem; font-weight: 600; overflow-wrap: anywhere; }
+      a.draw {
+        color: var(--ink);
+        text-decoration: none;
+        background-image: linear-gradient(currentColor, currentColor);
+        background-size: 0% 1px;
+        background-repeat: no-repeat;
+        background-position: 0 100%;
+        transition: background-size 0.35s ease, color 0.2s ease;
+        padding-bottom: 2px;
+      }
+      a.draw:hover, a.draw:focus-visible {
+        background-size: 100% 1px;
+        color: var(--gold);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        a.draw { transition: none; }
+      }
+
+      /* ---------- Rodapé ---------- */
+      footer {
+        border-top: 2px solid var(--line-strong);
+        margin-top: 2rem;
+        padding: 2.4rem 0 3rem;
+      }
+      .footer-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 2rem;
+        flex-wrap: wrap;
+        margin-bottom: 1.6rem;
+      }
+      footer .name {
+        font-family: var(--serif);
+        font-weight: 600;
+        font-size: 1.3rem;
+      }
+      footer .oab-line { color: var(--ink-soft); font-size: 0.95rem; }
+      footer .legal {
+        color: var(--ink-soft);
+        font-size: 0.88rem;
+        line-height: 1.6;
+        max-width: 46rem;
+        margin: 0;
+      }
+
+      /* ---------- Responsivo ---------- */
+      @media (max-width: 760px) {
+        .hero { grid-template-columns: 1fr; gap: 2.2rem; padding: 3.2rem 0 3rem; }
+        .hero-aside {
+          border-left: none;
+          border-top: 1px solid var(--line);
+          padding-left: 0;
+          padding-top: 1.4rem;
+          margin-top: 0;
+        }
+        .index-list > li { grid-template-columns: 3rem 1fr; }
+        .idx-body { grid-column: 2; }
+        .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+        .about-aside { max-width: 22rem; }
+        .section-head .sec-note { display: none; }
+      }
+      @media (max-width: 480px) {
+        .wrap { padding: 0 1.25rem; }
+        .letterhead { padding-top: 1.6rem; }
+        .letterhead-row { flex-direction: column; align-items: flex-start; gap: 0.9rem; }
+        .letterhead-meta { text-align: left; white-space: normal; }
+        .monogram { width: 2.6rem; height: 2.6rem; font-size: 1.15rem; }
+        section { padding: 2.8rem 0; }
+        .contact-line { grid-template-columns: 1fr; gap: 0.15rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Timbrado -->
+    <header class="letterhead">
+      <div class="wrap">
+        <div class="letterhead-row">
+          <div class="firm">
+            <div class="monogram" aria-hidden="true">IN</div>
+            <div>
+              <div class="firm-name">Izabella Nimer</div>
+              <div class="firm-sub">Advocacia</div>
+            </div>
+          </div>
+          <div class="letterhead-meta">
+            <strong>OAB/SP nº 109.215</strong><br />
+            São José do Rio Preto – SP
+          </div>
+        </div>
+        <div class="rule-double" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Apresentação -->
+      <div class="wrap">
+        <div class="hero">
+          <div>
+            <h1>Izabella Maria<br />Cassetari Nimer</h1>
+            <p class="intro">Advogada em São José do Rio Preto, no interior de São Paulo. Atende nas áreas Cível, Família, Criminal e Trabalhista — presencialmente no escritório e online, para clientes em outras cidades e no exterior.</p>
+            <a class="btn" href="https://wa.me/5517997756518" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+              Falar no WhatsApp
+            </a>
+          </div>
+          <aside class="hero-aside" aria-label="Dados do escritório">
+            <dl>
+              <dt>Escritório</dt>
+              <dd>São José do Rio Preto – SP</dd>
+              <dt>Atendimento</dt>
+              <dd>Presencial e online</dd>
+              <dt>Telefone / WhatsApp</dt>
+              <dd>(17) 99775-6518</dd>
+              <dt>E-mail</dt>
+              <dd>izabellanimer@uol.com.br</dd>
+            </dl>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Áreas de atuação -->
+      <section aria-labelledby="areas">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="areas">Áreas de atuação</h2>
+            <p class="sec-note">Quatro áreas, atendimento direto com a advogada.</p>
+          </div>
+          <ol class="index-list">
+            <li>
+              <span class="idx-num" aria-hidden="true">01</span>
+              <h3 class="idx-name">Cível</h3>
+              <div class="idx-body">
+                <p>Contratos, cobranças, responsabilidade civil e indenizações. Disputas patrimoniais conduzidas em juízo ou por acordo, conforme o caso.</p>
+              </div>
+            </li>
+            <li>
+              <span class="idx-num" aria-hidden="true">02</span>
+              <h3 class="idx-name">Família</h3>
+              <div class="idx-body">
+                <p class="narrow">Divórcio, guarda, pensão alimentícia, inventário e partilha de bens.</p>
+                <div class="destaque">
+                  <h3>Homologação de divórcio estrangeiro junto ao STJ</h3>
+                  <p>Quem se divorciou fora do Brasil precisa homologar a sentença no Superior Tribunal de Justiça para que o divórcio produza efeitos no país. O escritório conduz o processo do início ao fim — inclusive para brasileiros que vivem no exterior, que acompanham tudo à distância.</p>
+                </div>
+              </div>
+            </li>
+            <li>
+              <span class="idx-num" aria-hidden="true">03</span>
+              <h3 class="idx-name">Criminal</h3>
+              <div class="idx-body">
+                <p>Defesa em inquéritos policiais e processos criminais, com acompanhamento em audiências e nos demais atos do processo.</p>
+              </div>
+            </li>
+            <li>
+              <span class="idx-num" aria-hidden="true">04</span>
+              <h3 class="idx-name">Trabalhista</h3>
+              <div class="idx-body">
+                <p class="narrow">Verbas rescisórias, horas extras, reconhecimento de vínculo e acordos, para empregados e empregadores.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Sobre -->
+      <section aria-labelledby="sobre">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="sobre">Sobre</h2>
+          </div>
+          <div class="about-grid">
+            <div class="about-text">
+              <p>Izabella Maria Cassetari Nimer é advogada inscrita na OAB/SP sob o nº 109.215. Mantém escritório em São José do Rio Preto e atende também online, o que permite acompanhar casos de clientes que moram em outras cidades ou fora do Brasil.</p>
+              <p>Cada atendimento começa por uma conversa sobre o caso concreto. Documentos, prazos e custos são tratados com o cliente antes de qualquer providência, e o andamento é comunicado ao longo de todo o processo.</p>
+            </div>
+            <p class="about-aside">Atendimento presencial em São José do Rio Preto e online para o Brasil e o exterior.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contato -->
+      <section aria-labelledby="contato">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 id="contato">Contato</h2>
+          </div>
+          <p class="contact-lede">Para tratar de um caso, escreva pelo WhatsApp ou por e-mail informando, em poucas linhas, do que se trata.</p>
+          <div class="contact-lines">
+            <div class="contact-line">
+              <span class="k">WhatsApp</span>
+              <span class="v"><a class="draw" href="https://wa.me/5517997756518" target="_blank" rel="noopener">(17) 99775-6518</a></span>
+            </div>
+            <div class="contact-line">
+              <span class="k">E-mail</span>
+              <span class="v"><a class="draw" href="mailto:izabellanimer@uol.com.br">izabellanimer@uol.com.br</a></span>
+            </div>
+            <div class="contact-line">
+              <span class="k">Escritório</span>
+              <span class="v">São José do Rio Preto – SP</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="footer-row">
+          <span class="name">Izabella Maria Cassetari Nimer</span>
+          <span class="oab-line">Advogada · OAB/SP nº 109.215 · São José do Rio Preto – SP</span>
+        </div>
+        <p class="legal">O conteúdo deste site tem caráter exclusivamente informativo e não constitui aconselhamento jurídico. O contato por WhatsApp ou e-mail não cria, por si só, relação entre advogado e cliente: ela se forma apenas com a contratação formal dos serviços, conforme o Código de Ética e Disciplina da OAB.</p>
+      </div>
+    </footer>
+  </body>
+</html>
