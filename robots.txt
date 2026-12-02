@@ -1,0 +1,6 @@
+# Demonstracao nao aprovada: indexacao bloqueada ate a versao oficial.
+# Na versao oficial: remover o Disallow, manter o Sitemap e enviar no Google Search Console.
+User-agent: *
+Disallow: /
+
+Sitemap: https://smsato80.github.io/izabella-nimer-advocacia/sitemap.xml
